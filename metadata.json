@@ -1,0 +1,6 @@
+{
+  "name": "BET ZRK — Bureau d'Études & Travaux de Bâtiment",
+  "description": "Bureau d'études techniques en génie civil, charpente métallique, calculs parasismiques RPA et suivi de chantiers à Blida, Algérie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

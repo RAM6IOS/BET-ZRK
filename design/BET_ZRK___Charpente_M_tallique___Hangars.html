@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>BET ZRK — Bureau d'Études &amp; Travaux de Bâtiment</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "tertiary-container": "#1d292e",
+          "surface-bright": "#f9f9f6",
+          "secondary": "#904d00",
+          "on-error-container": "#93000a",
+          "on-tertiary-fixed-variant": "#3c494e",
+          "background": "#f9f9f6",
+          "on-secondary-container": "#6e3a00",
+          "on-primary": "#ffffff",
+          "primary-container": "#20282d",
+          "on-background": "#1a1c1b",
+          "secondary-fixed": "#ffdcc3",
+          "on-surface": "#1a1c1b",
+          "primary": "#0b1318",
+          "surface-container-high": "#e8e8e5",
+          "inverse-on-surface": "#f1f1ee",
+          "on-secondary": "#ffffff",
+          "surface-container-low": "#f4f4f1",
+          "error-container": "#ffdad6",
+          "inverse-primary": "#bfc8ce",
+          "surface-container-lowest": "#ffffff",
+          "outline": "#74777a",
+          "inverse-surface": "#2f312f",
+          "secondary-fixed-dim": "#ffb77d",
+          "outline-variant": "#c4c7ca",
+          "on-tertiary-fixed": "#111d22",
+          "on-primary-container": "#878f95",
+          "on-primary-fixed-variant": "#40484d",
+          "on-tertiary-container": "#839096",
+          "on-primary-fixed": "#151d21",
+          "tertiary-fixed-dim": "#bbc9cf",
+          "surface-container-highest": "#e2e3e0",
+          "on-error": "#ffffff",
+          "primary-fixed": "#dbe4ea",
+          "error": "#ba1a1a",
+          "surface-dim": "#dadad7",
+          "surface": "#f9f9f6",
+          "tertiary": "#081419",
+          "surface-tint": "#575f65",
+          "on-secondary-fixed-variant": "#6e3900",
+          "surface-variant": "#e2e3e0",
+          "primary-fixed-dim": "#bfc8ce",
+          "surface-container": "#eeeeeb",
+          "on-secondary-fixed": "#2f1500",
+          "secondary-container": "#ff9f49",
+          "on-surface-variant": "#44474a",
+          "tertiary-fixed": "#d7e5eb",
+          "on-tertiary": "#ffffff"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-sm": "0.5rem",
+          "margin-desktop": "4rem",
+          "space-xs": "0.25rem",
+          "gutter-desktop": "2rem",
+          "space-xl": "2.5rem",
+          "space-md": "1rem",
+          "margin-tablet": "2.5rem",
+          "gutter": "1.5rem",
+          "margin": "1.25rem",
+          "space-2xl": "4rem",
+          "space-lg": "1.5rem"
+        },
+        "fontFamily": {
+          "headline-sm": [
+            "Space Grotesk"
+          ],
+          "headline-lg-mobile": [
+            "Space Grotesk"
+          ],
+          "body-md": [
+            "Inter"
+          ],
+          "headline-md": [
+            "Space Grotesk"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "display-hero": [
+            "Space Grotesk"
+          ],
+          "mono-sm": [
+            "JetBrains Mono"
+          ],
+          "mono-lg": [
+            "JetBrains Mono"
+          ],
+          "headline-lg": [
+            "Space Grotesk"
+          ],
+          "label-caps": [
+            "JetBrains Mono"
+          ],
+          "body-sm": [
+            "Inter"
+          ],
+          "display-hero-mobile": [
+            "Space Grotesk"
+          ]
+        },
+        "fontSize": {
+          "headline-sm": [
+            "20px",
+            {
+              "lineHeight": "28px",
+              "letterSpacing": "0em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg-mobile": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-md": [
+            "15px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-md": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-lg": [
+            "18px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "400"
+            }
+          ],
+          "display-hero": [
+            "56px",
+            {
+              "lineHeight": "64px",
+              "letterSpacing": "-0.03em",
+              "fontWeight": "700"
+            }
+          ],
+          "mono-sm": [
+            "11px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.08em",
+              "fontWeight": "500"
+            }
+          ],
+          "mono-lg": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-lg": [
+            "40px",
+            {
+              "lineHeight": "48px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-caps": [
+            "10px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.14em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-sm": [
+            "13px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ],
+          "display-hero-mobile": [
+            "38px",
+            {
+              "lineHeight": "44px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ]
+        }
+      },
+    },
+  }</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-space-lg"><a class="flex flex-col group" data-path="accueil" href="#"><div class="flex items-center gap-space-xs"><span class="font-mono-sm text-mono-sm text-on-surface-variant">+36°28'N</span><span class="font-headline-sm text-headline-sm tracking-tight text-primary font-bold">BET ZRK</span></div><span class="font-label-caps text-label-caps uppercase text-on-surface-variant tracking-widest">Bureau d'Études &amp; Travaux</span></a><span class="hidden xl:inline-block font-mono-sm text-mono-sm text-on-surface-variant opacity-40">| REF: ALG-DZ-09</span></div><nav class="hidden lg:flex items-center gap-space-md font-mono-sm text-mono-sm uppercase tracking-wider" data-active-classes="text-on-surface font-semibold bg-surface-container"><a class="px-space-sm py-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="accueil" href="#">Accueil</a><a class="px-space-sm py-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="expertises" href="#">Nos expertises</a><a class="px-space-sm py-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="charpente-metallique" href="#">Charpente métallique</a><a class="px-space-sm py-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="realisations" href="#">Nos réalisations</a><a class="px-space-sm py-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="processus" href="#">Processus</a><a class="px-space-sm py-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="a-propos" href="#">À propos</a><a class="px-space-sm py-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-md"><a class="hidden md:flex items-center gap-space-xs font-mono-sm text-mono-sm text-on-surface-variant hover:text-on-surface transition-colors" href="tel:+213552145584"><span class="material-symbols-outlined text-[16px]">call</span><span>+213 552 14 55 84</span></a><a class="px-space-md py-space-sm bg-secondary text-on-secondary font-headline-sm text-mono-sm uppercase tracking-wider hover:bg-primary transition-colors flex items-center gap-space-xs" data-path="contact" href="#"><span class="material-symbols-outlined text-[16px]">architecture</span><span>Demander un devis</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- SECTION 1: HEADER BANNER & MASTER BRIEF -->
+<section class="w-full bg-surface py-space-xl px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="w-full flex flex-col gap-space-lg">
+<!-- Cadastral Datum & Breadcrumb Bar -->
+<div class="w-full flex flex-wrap items-center justify-between gap-space-sm bg-surface-container-low px-space-md py-space-xs">
+<div class="flex items-center gap-space-xs font-mono-sm text-mono-sm text-on-surface-variant">
+<a class="hover:text-primary transition-colors" data-path="accueil" href="#">ACCUEIL</a>
+<span>/</span>
+<a class="hover:text-primary transition-colors" data-path="expertises" href="#">NOS EXPERTISES</a>
+<span>/</span>
+<span class="text-primary font-semibold">[LOT 04 — CHARPENTE MÉTALLIQUE]</span>
+</div>
+<div class="flex items-center gap-space-md font-mono-sm text-mono-sm text-on-surface-variant">
+<span class="inline-flex items-center gap-space-xs">
+<span class="w-1.5 h-1.5 bg-secondary"></span>
+            SYS-REF: ALG-DZ-STR-2025
+          </span>
+<span class="hidden sm:inline">DTR-BC 2.44 / EUROCODE 3</span>
+</div>
+</div>
+<!-- Main Headline Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-end pt-space-sm">
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-space-xs bg-surface-container text-on-surface font-label-caps text-label-caps uppercase tracking-wider">
+<span class="w-2 h-2 bg-secondary"></span>
+            PÔLE CONSTRUCTION &amp; INGÉNIERIE MÉTALLIQUE
+          </div>
+<h1 class="font-display-hero text-display-hero text-primary tracking-tight">
+            Conception, Calcul et Réalisation de Structures &amp; Hangars Métalliques
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-4xl">
+            Une maîtrise intégrale de la chaîne de valeur : du dimensionnement réglementaire aux plans de calepinage, de l'usinage en préfabrication jusqu'au levage de haute précision sur site civil et saharien.
+          </p>
+</div>
+<div class="lg:col-span-4 flex flex-col gap-space-md bg-surface-container p-space-md">
+<div class="flex items-center justify-between font-mono-sm text-mono-sm text-on-surface-variant pb-space-xs bg-surface-container-high px-space-xs">
+<span>INDEX SPÉCIFICATIONS</span>
+<span>BLIDA (09) &amp; NATIONAL</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="p-space-xs bg-surface flex flex-col">
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">PORTÉE MAX LIBRE</span>
+<span class="font-headline-sm text-headline-sm text-primary">48.00 m</span>
+</div>
+<div class="p-space-xs bg-surface flex flex-col">
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">QUALITÉ ACIER</span>
+<span class="font-headline-sm text-headline-sm text-secondary">S275 / S355</span>
+</div>
+<div class="p-space-xs bg-surface flex flex-col">
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">NORMATIF SISMIQUE</span>
+<span class="font-headline-sm text-headline-sm text-primary">RPA99 / V2003</span>
+</div>
+<div class="p-space-xs bg-surface flex flex-col">
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">TONNAGE TRAITÉ</span>
+<span class="font-headline-sm text-headline-sm text-primary">+12 400 T</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs font-mono-sm text-mono-sm text-on-surface-variant pt-space-xs">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified</span>
+<span>Certification assemblages boulons HR 8.8 / 10.9</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: CYCLE DE VIE COMPLET (TECHNICAL PROCESS) -->
+<section class="w-full bg-surface-container-low py-space-2xl px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="w-full flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-mono-sm text-mono-sm text-secondary uppercase tracking-widest font-semibold">+ PROTOCOLE D'EXÉCUTION TECHNIQUE</span>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Cycle de Vie Complet d'un Projet Métallique</h2>
+</div>
+<p class="font-mono-sm text-mono-sm text-on-surface-variant max-w-md">
+          Chaque jalon est borné par des fiches d'approbation et notes de calculs contradictoires conformes aux règles parasismiques algériennes (RPA).
+        </p>
+</div>
+<!-- 6 Technical Phases Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-desktop">
+<!-- Phase 01 -->
+<div class="bg-surface p-space-lg flex flex-col justify-between shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm bg-surface-container-high px-space-sm">
+<span class="font-mono-sm text-mono-sm text-secondary font-semibold">PHASE 01</span>
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">ING-01</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Étude &amp; Conception préliminaire</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Analyse topographique, choix cinématique des géométries, trames de portées libres, définition des descentes de charges et cartographie d'exposition aux surcharges climatiques RNV 2013 (vent et neige).
+            </p>
+</div>
+<div class="pt-space-md mt-space-md bg-surface-container-lowest p-space-xs font-mono-sm text-mono-sm text-on-surface">
+            LIVRABLE : Plan d'implantation &amp; Modèle 3D filaire
+          </div>
+</div>
+<!-- Phase 02 -->
+<div class="bg-surface p-space-lg flex flex-col justify-between shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm bg-surface-container-high px-space-sm">
+<span class="font-mono-sm text-mono-sm text-secondary font-semibold">PHASE 02</span>
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">ING-02</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Calculs de Structure &amp; Eurocodes</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Modélisation éléments finis (MEF). Dimensionnement des profilés IPE, HEA, HEB et PRS. Justification analytique des assemblages, platines d'about, jarrets et vérification au cisaillement des boulons HR.
+            </p>
+</div>
+<div class="pt-space-md mt-space-md bg-surface-container-lowest p-space-xs font-mono-sm text-mono-sm text-on-surface">
+            LIVRABLE : Note de calcul certifiée CTC / Bureau de contrôle
+          </div>
+</div>
+<!-- Phase 03 -->
+<div class="bg-surface p-space-lg flex flex-col justify-between shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm bg-surface-container-high px-space-sm">
+<span class="font-mono-sm text-mono-sm text-secondary font-semibold">PHASE 03</span>
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">EXE-03</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Plans d'Exécution &amp; Atelier</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Élaboration sous Tekla Structures des fiches de débit, de perçage et de grugeage. Établissement des plans de traçage, calepinage précis des tôles de couverture, panneaux d'ossature et contreventements.
+            </p>
+</div>
+<div class="pt-space-md mt-space-md bg-surface-container-lowest p-space-xs font-mono-sm text-mono-sm text-on-surface">
+            LIVRABLE : Fichiers DSTV CNC &amp; Plans d'atelier côtés
+          </div>
+</div>
+<!-- Phase 04 -->
+<div class="bg-surface p-space-lg flex flex-col justify-between shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm bg-surface-container-high px-space-sm">
+<span class="font-mono-sm text-mono-sm text-secondary font-semibold">PHASE 04</span>
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">PRÉ-04</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Préfabrication en Usine</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Usinage à haute cadence des membrures, soudure semi-automatique certifiée sous flux continu. Traitement anticorrosion de surface : grenaillage au degré Sa 2.5, application du primaire époxy et laque polyuréthane.
+            </p>
+</div>
+<div class="pt-space-md mt-space-md bg-surface-container-lowest p-space-xs font-mono-sm text-mono-sm text-on-surface">
+            LIVRABLE : PV d'essais non-destructifs (CND) &amp; Épaisseurs
+          </div>
+</div>
+<!-- Phase 05 -->
+<div class="bg-surface p-space-lg flex flex-col justify-between shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm bg-surface-container-high px-space-sm">
+<span class="font-mono-sm text-mono-sm text-secondary font-semibold">PHASE 05</span>
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">SITE-05</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Levage &amp; Montage sur Site</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Acheminement sur chantiers avec convois adaptés. Opérations de grutage lourd, réglage des aplombs au théodolite numérique, serrage au couple dynamométrique contrôlé des tiges d'ancrage et boulons haute résistance.
+            </p>
+</div>
+<div class="pt-space-md mt-space-md bg-surface-container-lowest p-space-xs font-mono-sm text-mono-sm text-on-surface">
+            LIVRABLE : PV de récolement géométrique &amp; Torquage
+          </div>
+</div>
+<!-- Phase 06 -->
+<div class="bg-surface p-space-lg flex flex-col justify-between shadow-sm relative group hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm bg-surface-container-high px-space-sm">
+<span class="font-mono-sm text-mono-sm text-secondary font-semibold">PHASE 06</span>
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">FIN-06</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Bardage, Couverture &amp; Finitions</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Pose de panneaux sandwich PIR/PUR haute densité ou simple peau nervurée. Intégration de voûtes d'éclairage zénithal polycarbonate, chéneaux d'évacuation gravitaire, portes sectionnelles et exutoires de désenfumage.
+            </p>
+</div>
+<div class="pt-space-md mt-space-md bg-surface-container-lowest p-space-xs font-mono-sm text-mono-sm text-on-surface">
+            LIVRABLE : Réception définitive &amp; Dossier des Ouvrages Exécutés
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: GALERIE TECHNIQUE DÉTAILLÉE -->
+<section class="w-full bg-primary text-on-primary py-space-2xl px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="w-full flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-mono-sm text-mono-sm text-secondary uppercase tracking-widest font-semibold">+ ARCHIVE PHOTOGRAPHIQUE DE CHANTIER</span>
+<h2 class="font-headline-lg text-headline-lg text-on-primary tracking-tight">Ouvrages Témoins en Phase Montage &amp; Exploitation</h2>
+</div>
+<div class="flex items-center gap-space-sm font-mono-sm text-mono-sm text-inverse-primary bg-primary-container p-space-xs">
+<span class="material-symbols-outlined text-[18px]">photo_camera</span>
+<span>DOCUMENTATION IN SITU — ZONES INDUSTRIELLES DZ</span>
+</div>
+</div>
+<!-- Photographic Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-desktop items-stretch">
+<!-- Card 1: Erection Phase using https://lh3.googleusercontent.com/aida-public/AB6AXuASPlDegXFneR15-D-waHwD-k17m_ioWij-S0il19GJ-eDanPe4NQ6xbUP60DqOASZOfFKoSYKOP0Pu8oQAzL0B6Edc7H4RZNsi_AEQNsFs4Fj7iBbi1-9EqToH0UkvLTwIklrLGnke0X90CjRVCuCRKYhxdKCceA0vCFZqfmCkvyucdywGTYMC_5V_Ctx7iuHeuy6CfWYGuSONHvT8TjdnEDF1g8U95D-3rptVL6o -->
+<div class="flex flex-col bg-primary-container shadow-xl">
+<div class="w-full aspect-[16/10] overflow-hidden bg-tertiary-container relative">
+<img alt="Montage d'une immense ossature métallique industrielle avec fermes triangulées et grues de levage" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASPlDegXFneR15-D-waHwD-k17m_ioWij-S0il19GJ-eDanPe4NQ6xbUP60DqOASZOfFKoSYKOP0Pu8oQAzL0B6Edc7H4RZNsi_AEQNsFs4Fj7iBbi1-9EqToH0UkvLTwIklrLGnke0X90CjRVCuCRKYhxdKCceA0vCFZqfmCkvyucdywGTYMC_5V_Ctx7iuHeuy6CfWYGuSONHvT8TjdnEDF1g8U95D-3rptVL6o"/>
+<div class="absolute top-4 left-4 bg-primary/90 text-on-primary font-mono-sm text-mono-sm px-space-sm py-space-xs backdrop-blur-sm">
+              PHASE : ÉRECTION DES FERMES TREILLIS
+            </div>
+<div class="absolute bottom-4 right-4 bg-secondary text-on-secondary font-mono-sm text-mono-sm px-space-sm py-space-xs font-semibold">
+              ALTITUDE TRAVAIL : +18.50 M
+            </div>
+</div>
+<div class="p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between font-mono-sm text-mono-sm text-inverse-primary">
+<span>RÉF : STR-DZ-TREILLIS-42</span>
+<span>STRUCTURE OUVERTE HYPERSTATIQUE</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-primary">
+              Charpente Lourde à Portée Libre Sans Poteau Central
+            </h3>
+<p class="font-body-md text-body-md text-inverse-primary">
+              Assemblage d'une nef logistique de grande envergure. Utilisation de poutres treillis Warren à haute résistance pour éliminer les retombées intérieures et maximiser le volume de manutention pour grues automotrices.
+            </p>
+<div class="grid grid-cols-3 gap-space-xs pt-space-xs text-center font-mono-sm text-mono-sm">
+<div class="bg-tertiary p-space-xs">
+<span class="text-on-surface-variant block text-[10px]">PORTÉE TRUMEAU</span>
+<span class="font-bold text-on-primary">42 Mètres</span>
+</div>
+<div class="bg-tertiary p-space-xs">
+<span class="text-on-surface-variant block text-[10px]">COEF RPA (R)</span>
+<span class="font-bold text-secondary">R = 4.0</span>
+</div>
+<div class="bg-tertiary p-space-xs">
+<span class="text-on-surface-variant block text-[10px]">LIAISONS</span>
+<span class="font-bold text-on-primary">Boulonnage HR</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2: Clad Completed Hangar using https://lh3.googleusercontent.com/aida-public/AB6AXuDz5mvRuvr-QlWHHZoKjplAsi6cTAju5jwBwmthgtPDNxQBwQPDqz2oqPTShKfYu--Rk2Wolt-Rr5BWXEupMvvr8d2vMaArqbf3S-aSkN33gOT0USDrIkYqRH9hmnKFgZCa_nmIFAprC23qT86_AgGgFu8wmXIyevnD8JWHMLdoTwKr92zbqC9DMbdCl82K9Myx1k4P8ovpMeUl-fg7IgfuBe5EwaTGfnR2c5nOgZw -->
+<div class="flex flex-col bg-primary-container shadow-xl">
+<div class="w-full aspect-[16/10] overflow-hidden bg-tertiary-container relative">
+<img alt="Hangar industriel moderne entièrement bardé avec quais et voiries achevées en environnement saharien" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDz5mvRuvr-QlWHHZoKjplAsi6cTAju5jwBwmthgtPDNxQBwQPDqz2oqPTShKfYu--Rk2Wolt-Rr5BWXEupMvvr8d2vMaArqbf3S-aSkN33gOT0USDrIkYqRH9hmnKFgZCa_nmIFAprC23qT86_AgGgFu8wmXIyevnD8JWHMLdoTwKr92zbqC9DMbdCl82K9Myx1k4P8ovpMeUl-fg7IgfuBe5EwaTGfnR2c5nOgZw"/>
+<div class="absolute top-4 left-4 bg-primary/90 text-on-primary font-mono-sm text-mono-sm px-space-sm py-space-xs backdrop-blur-sm">
+              PHASE : CLOS-COUVERT LIVRÉ &amp; EXPLOITÉ
+            </div>
+<div class="absolute bottom-4 right-4 bg-primary text-on-primary font-mono-sm text-mono-sm px-space-sm py-space-xs">
+              SURFACE COUVERTE : 8 500 M²
+            </div>
+</div>
+<div class="p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between font-mono-sm text-mono-sm text-inverse-primary">
+<span>RÉF : STR-DZ-CLADDING-LOG</span>
+<span>COMPLEXE INDUSTRIEL ET ATELIERS</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-primary">
+              Hangar Industriel Clé en Main &amp; Quais Logistiques
+            </h3>
+<p class="font-body-md text-body-md text-inverse-primary">
+              Bâtiment industriel complet équipé de bardage double peau avec isolation thermique renforcée face aux amplitudes climatiques extrêmes. Intégration de portes sectionnelles industrielles, auvents et voiries lourdes.
+            </p>
+<div class="grid grid-cols-3 gap-space-xs pt-space-xs text-center font-mono-sm text-mono-sm">
+<div class="bg-tertiary p-space-xs">
+<span class="text-on-surface-variant block text-[10px]">BARDAGE</span>
+<span class="font-bold text-on-primary">Sandwich 80mm</span>
+</div>
+<div class="bg-tertiary p-space-xs">
+<span class="text-on-surface-variant block text-[10px]">HAUTEUR SOUS FERME</span>
+<span class="font-bold text-secondary">11.20 M</span>
+</div>
+<div class="bg-tertiary p-space-xs">
+<span class="text-on-surface-variant block text-[10px]">LIVRAISON</span>
+<span class="font-bold text-on-primary">Clé en Main</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: TYPOLOGIES D'OUVRAGES RÉALISABLES -->
+<section class="w-full bg-surface py-space-2xl px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="w-full flex flex-col gap-space-xl">
+<div class="flex flex-col gap-space-xs">
+<span class="font-mono-sm text-mono-sm text-secondary uppercase tracking-widest font-semibold">+ PROGRAMMES CONSTRUCTIFS</span>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Typologies d'Ouvrages Métalliques Réalisables</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+          Du simple auvent agricole aux usines de fabrication lourdes équipées d'engins de levage continus, nous adaptons les trames porteuses aux process industriels spécifiques de chaque exploitant.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop">
+<!-- Typo 1 -->
+<div class="bg-surface-container-low p-space-lg flex flex-col justify-between shadow-sm">
+<div class="flex flex-col gap-space-md">
+<div class="w-10 h-10 bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">warehouse</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Hangars de Stockage &amp; Logistique</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Grandes portées sans appuis intermédiaires pour un gerbage maximal en hauteur. Aménagement de zones de déchargement, sas d'étanchéité et plateformes de distribution.
+            </p>
+</div>
+<div class="pt-space-md font-mono-sm text-mono-sm text-secondary font-semibold">
+            Applications : Agroalimentaire, distribution, froid négatif.
+          </div>
+</div>
+<!-- Typo 2 -->
+<div class="bg-surface-container-low p-space-lg flex flex-col justify-between shadow-sm">
+<div class="flex flex-col gap-space-md">
+<div class="w-10 h-10 bg-secondary text-on-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">precision_manufacturing</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Usines avec Ponts Roulants</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Dimensionnement des chemins de roulement selon les cycles de fatigue dynamique. Portiques avec consoles renforcées et poteaux mixtes profilés pour charges de 5T à 32T.
+            </p>
+</div>
+<div class="pt-space-md font-mono-sm text-mono-sm text-secondary font-semibold">
+            Applications : Chaudronnerie, extrusion plastique, sidérurgie.
+          </div>
+</div>
+<!-- Typo 3 -->
+<div class="bg-surface-container-low p-space-lg flex flex-col justify-between shadow-sm">
+<div class="flex flex-col gap-space-md">
+<div class="w-10 h-10 bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">roofing</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Auvents, Cours &amp; Extensions</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Couverture de zones de manœuvre, extensions en porte-à-faux d'installations existantes sans interruption de la chaîne logistique en activité.
+            </p>
+</div>
+<div class="pt-space-md font-mono-sm text-mono-sm text-secondary font-semibold">
+            Applications : Postes de pesage, quais camion, abris matériel.
+          </div>
+</div>
+<!-- Typo 4 -->
+<div class="bg-surface-container-low p-space-lg flex flex-col justify-between shadow-sm">
+<div class="flex flex-col gap-space-md">
+<div class="w-10 h-10 bg-surface-container-highest text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">domain</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Bâtiments Mixtes &amp; Planchers Collaborants</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Ossatures multi-niveaux associant acier de charpente et planchers béton coulés sur bacs acier collaborants. Solution rapide pour sièges administratifs industriels.
+            </p>
+</div>
+<div class="pt-space-md font-mono-sm text-mono-sm text-secondary font-semibold">
+            Applications : Bureaux d'usine, showrooms techniques, R+2 à R+4.
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: COMPARATEUR TECHNIQUE & AVANTAGES DE L'ACIER -->
+<section class="w-full bg-surface-container py-space-2xl px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="w-full flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-mono-sm text-mono-sm text-secondary uppercase tracking-widest font-semibold">+ ANALYSE TECHNICO-ÉCONOMIQUE</span>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Pourquoi Choisir la Charpente Métallique ?</h2>
+</div>
+<p class="font-mono-sm text-mono-sm text-on-surface-variant max-w-sm">
+          Comparaison objective des performances constructives par rapport aux filières traditionnelles en béton armé coulé en place.
+        </p>
+</div>
+<!-- Technical Performance Matrix Table -->
+<div class="w-full overflow-x-auto shadow-sm bg-surface">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-primary text-on-primary font-mono-sm text-mono-sm uppercase">
+<th class="p-space-md">PARAMÈTRE DE COMPARAISON</th>
+<th class="p-space-md bg-secondary text-on-secondary">SOLUTION MÉTALLIQUE BET ZRK</th>
+<th class="p-space-md">BÉTON ARMÉ CLASSIQUE</th>
+<th class="p-space-md text-right">GAIN OBSERVÉ</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface">
+<tr class="bg-surface-container-lowest">
+<td class="p-space-md font-semibold text-primary">Délai global d'exécution</td>
+<td class="p-space-md bg-surface-container-low font-medium">Fabrication préfabriquée en atelier + montage à sec sur site</td>
+<td class="p-space-md text-on-surface-variant">Temps de coffrage, ferraillage, coulage et cure de 28 jours</td>
+<td class="p-space-md font-mono-sm text-mono-sm text-right text-secondary font-bold">-40% À -60% DE DÉLAI</td>
+</tr>
+<tr class="bg-surface">
+<td class="p-space-md font-semibold text-primary">Portées libres sans poteaux</td>
+<td class="p-space-md bg-surface-container-low font-medium">Jusqu'à 48m en profilés standards et treillis sans retombée massive</td>
+<td class="p-space-md text-on-surface-variant">Limité à 12-16m sauf poutres précontraintes coûteuses et lourdes</td>
+<td class="p-space-md font-mono-sm text-mono-sm text-right text-secondary font-bold">+200% DE VOLUME UTILE</td>
+</tr>
+<tr class="bg-surface-container-lowest">
+<td class="p-space-md font-semibold text-primary">Comportement Parasismique (RPA)</td>
+<td class="p-space-md bg-surface-container-low font-medium">Ductilité élevée, absorption d'énergie optimale, poids propre allégé</td>
+<td class="p-space-md text-on-surface-variant">Masse sismique élevée sollicitant sévèrement les fondations superficielles</td>
+<td class="p-space-md font-mono-sm text-mono-sm text-right text-secondary font-bold">RÉDUCTION EFFORT FONDATIONS</td>
+</tr>
+<tr class="bg-surface">
+<td class="p-space-md font-semibold text-primary">Évolution &amp; Modularité future</td>
+<td class="p-space-md bg-surface-container-low font-medium">Démontabilité intégrale, perçages faciles pour trémies, extensions aisées</td>
+<td class="p-space-md text-on-surface-variant">Démolitions destructives complexes (sciage au diamant, renforts carbone)</td>
+<td class="p-space-md font-mono-sm text-mono-sm text-right text-secondary font-bold">100% MODULABLE</td>
+</tr>
+<tr class="bg-surface-container-lowest">
+<td class="p-space-md font-semibold text-primary">Empreinte carbone &amp; Recyclage</td>
+<td class="p-space-md bg-surface-container-low font-medium">Matériau 100% recyclable à l'infini sans perte de caractéristiques physiques</td>
+<td class="p-space-md text-on-surface-variant">Gravats volumineux difficilement valorisables sans concassage énergivore</td>
+<td class="p-space-md font-mono-sm text-mono-sm text-right text-secondary font-bold">ÉCONOMIE CIRCULAIRE</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Technical Callout Strip -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-md pt-space-sm">
+<div class="p-space-md bg-surface flex flex-col gap-space-xs shadow-sm">
+<span class="font-mono-sm text-mono-sm text-secondary">RÉSISTANCE AU VENT</span>
+<span class="font-headline-sm text-headline-sm text-primary">160 km/h</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Calculé selon règles RNV Algérie zone côtière et hauts plateaux.</span>
+</div>
+<div class="p-space-md bg-surface flex flex-col gap-space-xs shadow-sm">
+<span class="font-mono-sm text-mono-sm text-secondary">TOLÉRANCE POSE</span>
+<span class="font-headline-sm text-headline-sm text-primary">± 2 mm</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Alignement par station totale laser sur têtes de poteaux.</span>
+</div>
+<div class="p-space-md bg-surface flex flex-col gap-space-xs shadow-sm">
+<span class="font-mono-sm text-mono-sm text-secondary">ISOLATION TOITURE</span>
+<span class="font-headline-sm text-headline-sm text-primary">U &lt; 0.28</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">W/(m²·K) par panneaux sandwich âme PIR ignifuge Euroclasse B-s2,d0.</span>
+</div>
+<div class="p-space-md bg-surface flex flex-col gap-space-xs shadow-sm">
+<span class="font-mono-sm text-mono-sm text-secondary">DURÉE DE VIE STRUCTURE</span>
+<span class="font-headline-sm text-headline-sm text-primary">50+ Ans</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Protection anticorrosion classe C3 / C4 selon ISO 12944.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 6: CALL TO ACTION & ESTIMATION ENGINE -->
+<section class="w-full bg-primary-container text-on-primary py-space-2xl px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="w-full max-w-5xl mx-auto flex flex-col items-center text-center gap-space-lg">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-space-xs bg-tertiary text-on-tertiary font-mono-sm text-mono-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">engineering</span>
+<span>DIVISION TRAVAUX MÉTALLIQUES &amp; ÉTUDES</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-primary tracking-tight max-w-3xl">
+        Vous avez un projet de hangar, entrepôt ou structure métallique en Algérie ?
+      </h2>
+<p class="font-body-lg text-body-lg text-inverse-primary max-w-2xl">
+        Bénéficiez d'un pré-dimensionnement gratuit de vos trames structurelles et d'un chiffrage estimatif rigoureux sous 48 heures ouvrées par nos ingénieurs calculateurs.
+      </p>
+<!-- Action buttons -->
+<div class="flex flex-wrap items-center justify-center gap-space-md pt-space-sm">
+<a class="px-space-xl py-space-md bg-secondary text-on-secondary font-headline-sm text-mono-sm uppercase tracking-wider hover:bg-primary transition-colors flex items-center gap-space-xs shadow-md" data-path="contact" href="#">
+<span class="material-symbols-outlined text-[18px]">calculate</span>
+<span>Demander un devis &amp; pré-étude</span>
+</a>
+<a class="px-space-lg py-space-md bg-surface text-primary font-mono-sm text-mono-sm uppercase tracking-wider hover:bg-surface-container-high transition-colors flex items-center gap-space-xs shadow-md" href="https://wa.me/213552145584" rel="noopener" target="_blank">
+<span class="material-symbols-outlined text-[18px] text-secondary">chat</span>
+<span>WhatsApp Direct : +213 552 14 55 84</span>
+</a>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-space-lg pt-space-md text-on-primary-container font-mono-sm text-mono-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Notes de calcul conformes RPA &amp; Eurocode</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Déplacement sur toute l'Algérie</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Assistance validation CTC garantie</span>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container text-on-surface pt-space-2xl pb-space-xl"><div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop"><div class="lg:col-span-4 flex flex-col gap-space-md"><div class="flex items-center gap-space-xs"><span class="font-mono-sm text-mono-sm text-on-surface-variant">[DIR-09]</span><span class="font-headline-sm text-headline-sm text-primary">BET ZRK</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">BET ZRK — ENTREPRISE TRAVAUX BÂTIMENT ZRK. Bureau d'ingénierie structurelle, calculs parasismiques RPA, conception charpente métallique et pilotage de chantiers civils &amp; industriels.</p><div class="flex items-center gap-space-xs font-mono-sm text-mono-sm text-on-surface-variant"><span class="material-symbols-outlined text-[16px]">location_on</span><span>Blida, Algérie (Wilaya 09) — Échelle Nationale</span></div></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><span class="font-label-caps text-label-caps uppercase text-on-surface-variant tracking-wider font-semibold">Cadre Technique &amp; Lignes</span><a class="font-mono-sm text-mono-sm text-on-surface-variant hover:text-on-surface" data-path="expertises" href="#">Études Techniques &amp; Génie Civil</a><a class="font-mono-sm text-mono-sm text-on-surface-variant hover:text-on-surface" data-path="charpente-metallique" href="#">Charpente Métallique &amp; Chaudronnerie</a><a class="font-mono-sm text-mono-sm text-on-surface-variant hover:text-on-surface" data-path="realisations" href="#">Réalisations Industrielles &amp; Tertiaires</a><a class="font-mono-sm text-mono-sm text-on-surface-variant hover:text-on-surface" data-path="processus" href="#">Normes Eurocodes &amp; DTR Algérien</a></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><span class="font-label-caps text-label-caps uppercase text-on-surface-variant tracking-wider font-semibold">Permanence de Liaison</span><div class="font-mono-sm text-mono-sm text-on-surface flex flex-col gap-space-xs"><span>Tél 1 : +213 (0) 655 24 57 07</span><span>Tél 2 : +213 (0) 552 14 55 84</span><span>Email : BETZRK@OUTLOOK.FR</span></div><div class="pt-space-xs"><a class="inline-flex items-center gap-space-xs px-space-md py-space-xs bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-mono-sm text-mono-sm" href="https://wa.me/213552145584" rel="noopener" target="_blank"><span class="material-symbols-outlined text-[16px]">chat</span><span>WhatsApp Direct Direction</span></a></div></div><div class="lg:col-span-2 flex flex-col gap-space-sm"><span class="font-label-caps text-label-caps uppercase text-on-surface-variant tracking-wider font-semibold">Système &amp; Accès</span><a class="inline-flex items-center gap-space-xs font-mono-sm text-mono-sm text-on-surface hover:text-secondary" data-path="direction-back-office" href="#"><span class="material-symbols-outlined text-[16px]">lock</span><span>Accès Espace Direction / Back-Office Démo</span></a><span class="font-mono-sm text-mono-sm text-on-surface-variant opacity-75">Console administrative BET</span></div></div><div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop mt-space-xl pt-space-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md font-mono-sm text-mono-sm text-on-surface-variant"><div class="flex flex-col gap-space-xs"><p>© 2025 BET ZRK — Tous droits réservés.</p><p class="text-[10px] text-on-surface-variant opacity-75 max-w-2xl">Avis de discrétion &amp; propriété intellectuelle : Les représentations graphiques, dossiers d'exécution et photographies de chantiers sont protégés par le secret professionnel et les conventions de maîtrise d'œuvre en vigueur.</p></div><div class="flex items-center gap-space-md"><span class="font-mono-sm text-mono-sm">LAT: 36.4702° N / LON: 2.8288° E</span></div></div></footer></body></html>

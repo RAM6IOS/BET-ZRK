@@ -1,0 +1,176 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tertiary-container: #1d292e;
+  --color-surface-bright: #f9f9f6;
+  --color-secondary: #904d00;
+  --color-on-error-container: #93000a;
+  --color-on-tertiary-fixed-variant: #3c494e;
+  --color-background: #f9f9f6;
+  --color-on-secondary-container: #6e3a00;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #20282d;
+  --color-on-background: #1a1c1b;
+  --color-secondary-fixed: #ffdcc3;
+  --color-on-surface: #1a1c1b;
+  --color-primary: #0b1318;
+  --color-surface-container-high: #e8e8e5;
+  --color-inverse-on-surface: #f1f1ee;
+  --color-on-secondary: #ffffff;
+  --color-surface-container-low: #f4f4f1;
+  --color-error-container: #ffdad6;
+  --color-inverse-primary: #bfc8ce;
+  --color-surface-container-lowest: #ffffff;
+  --color-outline: #74777a;
+  --color-inverse-surface: #2f312f;
+  --color-secondary-fixed-dim: #ffb77d;
+  --color-outline-variant: #c4c7ca;
+  --color-on-tertiary-fixed: #111d22;
+  --color-on-primary-container: #878f95;
+  --color-on-primary-fixed-variant: #40484d;
+  --color-on-tertiary-container: #839096;
+  --color-on-primary-fixed: #151d21;
+  --color-tertiary-fixed-dim: #bbc9cf;
+  --color-surface-container-highest: #e2e3e0;
+  --color-on-error: #ffffff;
+  --color-primary-fixed: #dbe4ea;
+  --color-error: #ba1a1a;
+  --color-surface-dim: #dadad7;
+  --color-surface: #f9f9f6;
+  --color-tertiary: #081419;
+  --color-surface-tint: #575f65;
+  --color-on-secondary-fixed-variant: #6e3900;
+  --color-surface-variant: #e2e3e0;
+  --color-primary-fixed-dim: #bfc8ce;
+  --color-surface-container: #eeeeeb;
+  --color-on-secondary-fixed: #2f1500;
+  --color-secondary-container: #ff9f49;
+  --color-on-surface-variant: #44474a;
+  --color-tertiary-fixed: #d7e5eb;
+  --color-on-tertiary: #ffffff;
+
+  --font-headline-sm: "Space Grotesk", sans-serif;
+  --font-headline-lg-mobile: "Space Grotesk", sans-serif;
+  --font-body-md: "Inter", sans-serif;
+  --font-headline-md: "Space Grotesk", sans-serif;
+  --font-body-lg: "Inter", sans-serif;
+  --font-display-hero: "Space Grotesk", sans-serif;
+  --font-mono-sm: "JetBrains Mono", monospace;
+  --font-mono-lg: "JetBrains Mono", monospace;
+  --font-headline-lg: "Space Grotesk", sans-serif;
+  --font-label-caps: "JetBrains Mono", monospace;
+  --font-body-sm: "Inter", sans-serif;
+  --font-display-hero-mobile: "Space Grotesk", sans-serif;
+
+  --spacing-space-xs: 0.25rem;
+  --spacing-space-sm: 0.5rem;
+  --spacing-space-md: 1rem;
+  --spacing-space-lg: 1.5rem;
+  --spacing-space-xl: 2.5rem;
+  --spacing-space-2xl: 4rem;
+  --spacing-margin: 1.25rem;
+  --spacing-margin-tablet: 2.5rem;
+  --spacing-margin-desktop: 4rem;
+  --spacing-gutter: 1.5rem;
+  --spacing-gutter-desktop: 2rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overscroll-behavior: none;
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+  }
+}
+
+.text-display-hero {
+  font-size: clamp(2.375rem, 3.8vw, 3.5rem);
+  line-height: 1.14;
+  letter-spacing: -0.03em;
+  font-weight: 700;
+}
+
+.text-headline-lg {
+  font-size: clamp(1.75rem, 2.6vw, 2.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+.text-headline-md {
+  font-size: 28px;
+  line-height: 36px;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+
+.text-headline-sm {
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0em;
+  font-weight: 600;
+}
+
+.text-body-lg {
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+}
+
+.text-body-md {
+  font-size: 15px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.text-body-sm {
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 400;
+}
+
+.text-mono-lg {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+}
+
+.text-mono-sm {
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: 0.08em;
+  font-weight: 500;
+}
+
+.text-label-caps {
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: 0.14em;
+  font-weight: 600;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
